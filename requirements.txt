@@ -1,0 +1,6 @@
+streamlit
+supabase
+zxingcpp
+numpy
+pillow
+requests
